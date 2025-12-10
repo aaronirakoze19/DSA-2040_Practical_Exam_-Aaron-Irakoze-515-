@@ -10,3 +10,14 @@ This consists with implementing Data Warehousing, ETL, OLAP analysis, and Data M
 For Data Mining, preprocessing is performed using pandas, NumPy, scikit-learn, and seaborn, including scaling (MinMaxScaler), encoding, summary statistics, pairplots, heatmaps, and outlier boxplots, followed by an 80/20 train-test split. K-Means clustering with sklearn.cluster is applied with k = 3, alongside ARI evaluation, elbow analysis, and scatterplot visualization. Classification uses a Decision Tree and KNN (k=5), with metrics such as accuracy, precision, recall, and F1-score computed using sklearn.metrics, and the tree visualized using plot_tree. Association rule mining uses mlxtend.frequent_patterns to apply Apriori with min_support 0.2 and min_confidence 0.5, generating top rules and analyzing one for business insight.
 
 This demonstrates full data lifecycle skills—designing schemas, transforming data, executing OLAP queries, building ML models, and interpreting analytical results—supported by clear folder organization, scripts, outputs, and visualizations.
+
+
+
+File	Description
+Task 1 Data Warehouse Design /  	Schema diagram, SQL script, explanation
+ETL Process /	 ETL Python script + DB + screenshots
+olap Queries and Analysis /  	SQL queries, visualization, report
+Task 2 Clustering /  	Clustering script + plots + analysis
+Part A Classification  /  	Decision tree, KNN, metrics, association rules
+online_retail.xlsx	Dataset used (if real dataset)
+
